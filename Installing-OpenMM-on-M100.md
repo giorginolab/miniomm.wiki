@@ -44,6 +44,25 @@ export OPENMM_CUDA_COMPILER=nvcc
 python -m simtk.testInstallation
 ```
 
+As of OpenMM 7.4.1, the CPU platform seems buggy. This seems reported [here](https://github.com/openmm/openmm/issues/2470). We only care about CUDA.
+
+```
+OpenMM Version: 7.4.1
+Git Revision: 068f120206160d5151c9af0baf810384bba8d052
+
+There are 3 Platforms available:
+
+1 Reference - Successfully computed forces
+2 CPU - Successfully computed forces
+3 CUDA - Successfully computed forces
+
+Median difference in forces between platforms:
+
+Reference vs. CPU: 0.194358  *** LARGE DIFFERENCE **
+Reference vs. CUDA: 6.73291e-06
+CPU vs. CUDA: 0.199485  *** LARGE DIFFERENCE **
+```
+
 ## Test speed
 
 ```
