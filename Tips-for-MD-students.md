@@ -1,10 +1,34 @@
-Linux basics: https://ryanstutorials.net/linuxtutorial/
+# Linux 
+
+## Having a Linux installation handy
 
 If you are using Windows 10, install WSL and get some practice with it: https://docs.microsoft.com/it-it/windows/wsl/install-win10
 
-Inside the WSL terminal, install Conda and HTMD : https://software.acellera.com/install-htmd.html . Note that you need to use the **Linux** 64 bit installer of Conda.
+## Learn the basics
 
-Get access to Cineca
+Please read https://ryanstutorials.net/linuxtutorial/
+
+# Software
+
+## Install HTMD
+
+Inside the WSL terminal, install Conda and HTMD by following these instructions: https://software.acellera.com/install-htmd.html . 
+
+Note that you need to use the **Linux** 64 bit installer of Conda. 
+
+## Learn HTMD and Python
+
+Read [this chapter](https://github.com/giorginolab/preprints-repository/tree/master/analysis_libraries_chapter). 
+
+Get some practice with the tutorials here https://software.acellera.com/docs/latest/htmd/tutorials.html
+
+## Install VMD
+
+[Download and install](https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD) VMD **for Windows**. 
+(You may also want PyMol and Chimera.)
+
+# Supercomputing access
+
 1. Enroll to https://userdb.hpc.cineca.it/
 2. Tell me so I add you to my project
 3. Ask HPC ISCRA access
