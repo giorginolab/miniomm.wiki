@@ -70,3 +70,19 @@ cd $HOME/openmm/examples
 python benchmark.py --heavy --precision=mixed --test pme --device 1 --platform CUDA --seconds 20
 ```
 
+# Create a Modulefile
+
+```
+mkdir -p $HOME/.modulefiles/openmm
+mcedit ~/.modulefiles/openmm/7.4.1
+```
+
+And copy the following in
+
+```
+#%Module
+set p $env(HOME)/openmm
+setenv OPENMM_HOME $p
+setenv OPENMM_CUDA_COMPILER nvcc
+prepend-path LD_LIBRARY_PATH $p/lib
+```
