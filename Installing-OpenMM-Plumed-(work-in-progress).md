@@ -5,6 +5,7 @@ module add cmake
 module add gnu
 module add cuda
 module add openmm
+module add plumed
 
 git clone https://github.com/openmm/openmm-plumed
 cd openmm-plumed
