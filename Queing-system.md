@@ -1,11 +1,24 @@
-# Spent hours
+# Manual
+
+https://slurm.schedmd.com/sbatch.html#index
+
+
+## Spent hours
 
 ```
 saldo -b
 ```
 
 
-# Interactive submission for testing
+## Check what's running
+
+```
+squeue -u $USER
+squeue -A iscrc_gsnsdr2
+```
+
+
+## Interactive submission for testing
 
 ```
 srun --gres=gpu:1 --pty bash
@@ -13,23 +26,22 @@ srun --gres=gpu:1 --pty bash
 
 Note that the prompt changes indicating a different node!
 
-# Submission
+## Submission
 
 ```
-srun  --gres=gpu:1  python diala.py
+srun  --gres=gpu:1 -p m100_usr_prod python diala.py
 ```
 
-# Check what's running
 
-```
-squeue -u $USER
-squeue -A iscrc_gsnsdr2
-```
-
-# Cancel
+## Cancel
 
 ```
 scancel <JOB_ID>
 ```
 
+# Technical stuff
+
+```
+sinfo     # list partitions
+```
 
