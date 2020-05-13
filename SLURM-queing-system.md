@@ -13,8 +13,11 @@ saldo -b
 ## Check what's running
 
 ```
-squeue -u $USER
-squeue -A iscrc_gsnsdr2
+squeue -l -u $USER
+squeue -l -A iscrc_gsnsdr2
+
+sacct -l -u $USER|less -S
+
 ```
 
 
@@ -29,7 +32,7 @@ Note that the prompt changes indicating a different node!
 ## Submission
 
 ```
-srun  --gres=gpu:1 -p m100_usr_prod python diala.py
+srun  --gres=gpu:1 --time 23:30:00 -p m100_usr_prod python diala.py
 ```
 
 
