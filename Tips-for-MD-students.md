@@ -27,6 +27,10 @@ Get some practice with the tutorials here https://software.acellera.com/docs/lat
 [Download and install](https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD) VMD **for Windows**. 
 (You may also want PyMol and Chimera.)
 
+## Install MobaXTerm
+
+[Download and install](https://mobaxterm.mobatek.net/) MobaXTerm (the free version).  It is useful to login to remote hosts and easily transfer files.
+
 # Supercomputing access
 
 1. Enroll to https://userdb.hpc.cineca.it/
