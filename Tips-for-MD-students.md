@@ -8,7 +8,7 @@ If you are using Windows 10, install WSL and get some practice with it: https://
 
 Please read https://ryanstutorials.net/linuxtutorial/
 
-# Molecular dynamics
+# Molecular dynamics
 
 * Read this paper https://www.annualreviews.org/doi/full/10.1146/annurev-biophys-042910-155245?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub++0pubmed
 
