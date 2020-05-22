@@ -4,6 +4,8 @@
 
 * Please read [this chapter](https://github.com/giorginolab/preprints-repository/tree/master/analysis_libraries_chapter) too. 
 
+* And this: Martinez-Rosell, Gerard, et al. [Drug discovery and molecular dynamics: methods, applications and perspective beyond the second timescale.](https://scholar.google.it/scholar?cluster=13900861409496502368&hl=it&as_sdt=0,5) Current topics in medicinal chemistry 17.23 (2017): 2617-2625.
+
 # Linux 
 
 You will need a Linux (or WSL, see below) installation handy.
