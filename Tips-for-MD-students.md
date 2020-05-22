@@ -1,18 +1,20 @@
-# Linux 
-
-Have a Linux installation handy.
-
-* If you are using Windows 10, install WSL and get some practice with it: https://docs.microsoft.com/it-it/windows/wsl/install-win10
-
-Learn the basics
-
-* Please read https://ryanstutorials.net/linuxtutorial/
-
 # Molecular dynamics
 
 * Read this paper: Ron O. Dror, Robert M. Dirks, J.P. Grossman, Huafeng Xu, David E. Shaw. [Biomolecular Simulation: A Computational Microscope for Molecular Biology](https://www.annualreviews.org/doi/full/10.1146/annurev-biophys-042910-155245?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub++0pubmed) Annual Review of Biophysics 2012 41:1, 429-452  
 
 * Please read [this chapter](https://github.com/giorginolab/preprints-repository/tree/master/analysis_libraries_chapter) too. 
+
+# Linux 
+
+You will need a Linux (or WSL, see below) installation handy.
+
+* If you are using Windows 10, install WSL (Windows Subsystem for Linux) and get some practice with it: https://docs.microsoft.com/it-it/windows/wsl/install-win10
+
+Learn the basics
+
+* Please read https://ryanstutorials.net/linuxtutorial/
+
+
 
 # Software
 
