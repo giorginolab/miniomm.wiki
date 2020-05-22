@@ -1,12 +1,12 @@
 # Linux 
 
-## Having a Linux installation handy
+Have a Linux installation handy.
 
-If you are using Windows 10, install WSL and get some practice with it: https://docs.microsoft.com/it-it/windows/wsl/install-win10
+* If you are using Windows 10, install WSL and get some practice with it: https://docs.microsoft.com/it-it/windows/wsl/install-win10
 
-## Learn the basics
+Learn the basics
 
-Please read https://ryanstutorials.net/linuxtutorial/
+* Please read https://ryanstutorials.net/linuxtutorial/
 
 # Molecular dynamics
 
@@ -16,24 +16,23 @@ Please read https://ryanstutorials.net/linuxtutorial/
 
 # Software
 
-## Install HTMD
+Install HTMD
 
-Inside the WSL terminal, install Conda and HTMD by following these instructions: https://software.acellera.com/install-htmd.html . 
+* If using Windows, install Conda and HTMD by following these instructions **inside the WSL terminal**: https://software.acellera.com/install-htmd.html .  Note that you need to use the **Linux** 64 bit installer of Conda. 
+* For Linux, the instructions work right away.
 
-Note that you need to use the **Linux** 64 bit installer of Conda. 
+Learn HTMD and Python
 
-## Learn HTMD and Python
+* Get some practice with the tutorials here https://software.acellera.com/docs/latest/htmd/tutorials.html
 
-Get some practice with the tutorials here https://software.acellera.com/docs/latest/htmd/tutorials.html
+Install VMD
 
-## Install VMD
-
-[Download and install](https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD) VMD **for Windows**. 
+* [Download and install](https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD) VMD **for Windows**. 
 (You may also want PyMol and Chimera.)
 
-## Install MobaXTerm
+Install MobaXTerm
 
-[Download and install](https://mobaxterm.mobatek.net/) MobaXTerm (the free version).  It is useful to login to remote hosts and easily transfer files.
+* [Download and install](https://mobaxterm.mobatek.net/) MobaXTerm (the free version).  It is useful to login to remote hosts and easily transfer files.
 
 # Supercomputing access
 
