@@ -8,6 +8,12 @@ If you are using Windows 10, install WSL and get some practice with it: https://
 
 Please read https://ryanstutorials.net/linuxtutorial/
 
+# Molecular dynamics
+
+* Read this paper https://www.annualreviews.org/doi/full/10.1146/annurev-biophys-042910-155245?url_ver=Z39.88-2003&rfr_id=ori%3Arid%3Acrossref.org&rfr_dat=cr_pub++0pubmed
+
+* Please read [this chapter](https://github.com/giorginolab/preprints-repository/tree/master/analysis_libraries_chapter). 
+
 # Software
 
 ## Install HTMD
@@ -17,8 +23,6 @@ Inside the WSL terminal, install Conda and HTMD by following these instructions:
 Note that you need to use the **Linux** 64 bit installer of Conda. 
 
 ## Learn HTMD and Python
-
-Read [this chapter](https://github.com/giorginolab/preprints-repository/tree/master/analysis_libraries_chapter). 
 
 Get some practice with the tutorials here https://software.acellera.com/docs/latest/htmd/tutorials.html
 
