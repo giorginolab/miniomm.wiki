@@ -1,5 +1,8 @@
+[PLUMED](https://www.plumed.org//) is an engine for free energy calculations.
+
 ```
 pver=2.6.0
+
 wget https://github.com/plumed/plumed2/releases/download/v2.6.0/plumed-$pver.tgz
 tar -zxvf plumed-$pver.tgz
 cd plumed-$pver
