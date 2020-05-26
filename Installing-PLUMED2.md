@@ -1,10 +1,13 @@
 ```
-wget https://github.com/plumed/plumed2/releases/download/v2.6.0/plumed-2.6.0.tgz
-tar -zxvf plumed-2.6.0.tgz
-cd plumed-2.6.0
-./configure --prefix=$HOME/Apps/plumed-2.6.0
+pver=2.6.0
+wget https://github.com/plumed/plumed2/releases/download/v2.6.0/plumed-$pver.tgz
+tar -zxvf plumed-$pver.tgz
+cd plumed-$pver
+./configure --prefix=$HOME/Apps/plumed-$pver
 make -j8
 make install
 
+mkdir -p $HOME/.modulefiles/plumed
+cp $HOME/Apps/plumed-$pver/lib/plumed/modulefile $HOME/.modulefiles/plumed/$pver
 ```
 
