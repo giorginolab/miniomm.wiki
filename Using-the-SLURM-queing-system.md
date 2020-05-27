@@ -6,50 +6,51 @@ https://www.cism.ucl.ac.be/Services/Formations/slurm/2016/slurm.pdf
 
 ## Spent hours
 
-```
-saldo -b
-```
+    saldo -b
 
 
 ## Check what's running
 
-```
-squeue -l -u $USER
-squeue -l -A iscrc_gsnsdr2
+My jobs
 
-sacct -l -u $USER|less -S
+    squeue -l -u $USER
 
-```
+My colleagues'
+
+    squeue -l -A iscrc_gsnsdr2
+
+Details of present and past runs
+
+    sacct -l -u $USER|less -S
 
 
 ## Interactive submission for testing
 
-```
-srun --gres=gpu:1 --pty bash
-```
+    srun --gres=gpu:1 --pty bash
+
 
 Note that the prompt changes indicating a different node!
 
 ## Submission
 
-```
-# A 4-hour max test queue (free time)
-srun  --gres=gpu:1 --time 4:00:00 -p m100_all_serial miniomm 
+A 4-hour max test queue (free time)
 
-# A 24-hour max production queue (consumes account time)
-srun  --gres=gpu:1 --time 23:30:00 -p m100_usr_prod miniomm
-```
+    sbatch  --gres=gpu:1 --time 4:00:00 -p m100_all_serial miniomm 
+
+
+A 24-hour max production queue (consumes account time)
+
+    sbatch  --gres=gpu:1 --time 23:30:00 -p m100_usr_prod miniomm
+
 
 
 ## Cancel
 
-```
-scancel <JOB_ID>
-```
+    scancel <JOB_ID>
+
 
 # Technical stuff
 
-```
-sinfo     # list partitions
-```
+    sinfo     # list partitions
+
 
