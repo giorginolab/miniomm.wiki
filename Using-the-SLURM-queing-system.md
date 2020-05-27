@@ -2,6 +2,7 @@
 
 https://slurm.schedmd.com/sbatch.html#index
 
+https://www.cism.ucl.ac.be/Services/Formations/slurm/2016/slurm.pdf
 
 ## Spent hours
 
