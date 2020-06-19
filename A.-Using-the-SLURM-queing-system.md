@@ -29,6 +29,7 @@ Details of present and past runs
     srun --gres=gpu:1 --pty bash
 
 or
+
     srun --gres=gpu:1 --pty miniomm [parameters]
 
 
