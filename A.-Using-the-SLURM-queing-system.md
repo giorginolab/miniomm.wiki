@@ -50,7 +50,12 @@ A 24-hour max production queue (consumes account time)
 
 ## Submitting multiple steps
 
-The `sbatch_many <NUM> <ARGS>` utility creates a chain of jobs. It's useful for runs which don't fit the 24h limit. Example usage:
+The `sbatch_many <NUM> <ARGS>` utility creates a chain of jobs, i.e. one which 
+starts when the other ends (even with error). It's useful for runs which don't fit the 24h limit. 
+Note that cancelling jobs will only cancel one step - the dependents will run nevertheless
+if you don't cancel them too.
+
+Example usage:
 
     sbatch_many 4 --gres=gpu:1 --time 4:00:00 miniomm
 
