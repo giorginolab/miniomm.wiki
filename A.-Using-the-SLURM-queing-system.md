@@ -48,6 +48,12 @@ A 24-hour max production queue (consumes account time)
     sbatch  --gres=gpu:1 --time 23:30:00 -p m100_usr_prod miniomm
 
 
+## Submitting multiple steps
+
+The `sbatch_many <NUM> <ARGS>` utility creates a chain of jobs. It's useful for runs which don't fit the 24h limit. Example usage:
+
+    sbatch_many 4 --gres=gpu:1 --time 4:00:00 miniomm
+
 
 ## Cancel
 
