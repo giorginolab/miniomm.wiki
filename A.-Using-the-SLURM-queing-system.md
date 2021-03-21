@@ -59,11 +59,25 @@ Example usage:
 
     sbatch_many 4 --gres=gpu:1 --time 4:00:00 miniomm
 
+Or, for the long queue:
+
+    sbatch_many 4 --gres=gpu:1 -p m100_usr_prod --time 23:30:00 miniomm
+
 
 ## Cancel
 
     scancel <JOB_ID>
 
+
+## In case of multiple accounts
+
+Put this in `.bashrc`...
+
+```
+export SLURM_ACCOUNT=[xxxxxxx]
+export SALLOC_ACCOUNT=$SLURM_ACCOUNT
+export SBATCH_ACCOUNT=$SLURM_ACCOUNT
+```
 
 # Technical stuff
 
