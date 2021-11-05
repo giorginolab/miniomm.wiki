@@ -10,11 +10,6 @@ launch you executable or interactive session via the `srun` or `sbatch` commands
 
 
 
-# Manual
-
-https://slurm.schedmd.com/sbatch.html#index
-
-https://www.cism.ucl.ac.be/Services/Formations/slurm/2016/slurm.pdf
 
 ## Spent hours
 
@@ -92,6 +87,8 @@ Or, for the long queue:
 
 ## Cancel
 
+This aborts running jobs, or cancels scheduled ones.
+
     scancel <JOB_ID>
 
 
@@ -105,8 +102,13 @@ export SALLOC_ACCOUNT=$SLURM_ACCOUNT
 export SBATCH_ACCOUNT=$SLURM_ACCOUNT
 ```
 
-# Technical stuff
+## Technical stuff
 
     sinfo     # list partitions
 
 
+# Documentation and further information
+
+https://slurm.schedmd.com/sbatch.html#index
+
+https://www.cism.ucl.ac.be/Services/Formations/slurm/2016/slurm.pdf
