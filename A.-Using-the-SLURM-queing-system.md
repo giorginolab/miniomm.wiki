@@ -1,3 +1,15 @@
+# Overview
+
+When you login to a CINECA machine, you are usually in a "login node". There you can run *small*
+jobs. This includes, for example, downloading  software using `git`, compiling it, installing
+conda, and so on. 
+
+If a process launched on a login node takes too many resources, it is killed automatically. 
+To run *longer* processes you will need to use the SLURM queing system, and in particular
+launch you executable or interactive session via the `srun` or `sbatch` commands.
+
+
+
 # Manual
 
 https://slurm.schedmd.com/sbatch.html#index
@@ -6,8 +18,13 @@ https://www.cism.ucl.ac.be/Services/Formations/slurm/2016/slurm.pdf
 
 ## Spent hours
 
+First of all, take note of your "account". This is needed to use the queing system.
+The "account" is the first column in the output of...
+
     saldo -b
 
+If not assigned automatically, pass the  `-A xxx` option to the `srun` and `sbatch` commands 
+to specify the project account. (See below how to set it once for all)
 
 ## Check what's running
 
@@ -26,24 +43,33 @@ Details of present and past runs
 
 ## Interactive submission for testing
 
-    srun --gres=gpu:1 --pty bash
+In the following, use the `[--gres=gpu:1]` option to request a GPU. This is needed for 
+miniomm, for example.
 
-or
+Purely interactive command: it will allocate an interactive shell.
 
-    srun --gres=gpu:1 --pty miniomm [parameters]
+    srun [--gres=gpu:1] --pty bash
 
+Launch a command with output on the current terminal.
 
+    srun [--gres=gpu:1] --pty miniomm [parameters]
 
 Note that the prompt changes indicating a different node!
 
-## Submission
 
-A 4-hour max test queue (free time)
+## Batch (background) submission
+
+To launch longer running processes, you may want to detach from the 
+current terminal and run in background. This is important because 
+the "time slot" may take a long while to be assigned.
+
+If the process runs in < 4 hours, you may use the test queue, 
+which is "free":
 
     sbatch  --gres=gpu:1 --time 4:00:00 -p m100_all_serial miniomm 
 
 
-A 24-hour max production queue (consumes account time)
+Otherwise, there is a 24-hour-max production queue (consumes account time)
 
     sbatch  --gres=gpu:1 --time 23:30:00 -p m100_usr_prod miniomm
 
