@@ -91,6 +91,10 @@ This aborts running jobs, or cancels scheduled ones.
 
     scancel <JOB_ID>
 
+This cancels all of your jobs
+
+    squeue --me -h -o %i|xargs scancel
+
 
 ## In case of multiple accounts
 
