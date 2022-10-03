@@ -35,6 +35,11 @@ Details of present and past runs
 
     sacct -l -u $USER|less -S
 
+Historical usage
+
+    sreport -t hours cluster AccountUtilizationByUser  Tree start=2021-06-01 
+
+
 
 ## Interactive submission for testing
 
@@ -71,7 +76,7 @@ Otherwise, there is a 24-hour-max production queue (consumes account time)
 
 ## Submitting multiple steps
 
-The `sbatch_many <NUM> <ARGS>` utility creates a chain of jobs, i.e. one which 
+The `sbatch_many <NUM> <ARGS>` utility (miniomm-specific) creates a chain of jobs, i.e. one which 
 starts when the other ends (even with error). It's useful for runs which don't fit the 24h limit. 
 Note that cancelling jobs will only cancel one step - the dependents will run nevertheless
 if you don't cancel them too.
