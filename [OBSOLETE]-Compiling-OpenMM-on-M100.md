@@ -1,9 +1,10 @@
 You will need to adapt these instructions to the current OpenMM version (7.4.1 as of this writing).
 
+
 ## Create a conda environment
 
 ```
-conda create -n openmm8-test
+conda create -n openmm8-test  -c conda-forge cmake make cython swig fftw doxygen numpy
 conda activate openmm8-test
 ```
 
