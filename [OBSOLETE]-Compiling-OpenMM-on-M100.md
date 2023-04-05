@@ -39,7 +39,7 @@ make PythonInstall
 
 ```
 export OPENMM_CUDA_COMPILER=nvcc   # This may or may not be needed
-python -m simtk.testInstallation
+python -m openmm.testInstallation
 ```
 
 ```
