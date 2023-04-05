@@ -60,6 +60,6 @@ All differences are within tolerance.
 
 ```
 cd $CONDA_PREFIX/examples
-python benchmark.py --heavy --precision=mixed --test pme --device 1 --platform CUDA --seconds 20
+python benchmark.py  --precision=mixed --test pme --device 1 --platform CUDA --seconds 20
 ```
  
