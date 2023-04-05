@@ -64,23 +64,7 @@ All differences are within tolerance.
 ## Test speed
 
 ```
-cd $HOME/Apps/openmm-7.5.0/examples
+cd $CONDA_PREFIX/share/openmm/examples
 python benchmark.py --heavy --precision=mixed --test pme --device 1 --platform CUDA --seconds 20
 ```
-
-# Create a Modulefile
-
-```
-mkdir -p $HOME/.modulefiles/openmm
-mcedit ~/.modulefiles/openmm/7.5.0
-```
-
-And copy the following in
-
-```
-#%Module
-set p $env(HOME)/Apps/openmm-7.5.0
-setenv OPENMM_HOME $p
-# setenv OPENMM_CUDA_COMPILER nvcc   # No longer ok as of sep-2020
-prepend-path LD_LIBRARY_PATH $p/lib
-```
+ 
