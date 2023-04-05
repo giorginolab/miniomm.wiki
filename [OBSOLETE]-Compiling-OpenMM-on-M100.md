@@ -59,7 +59,7 @@ All differences are within tolerance.
 ## Test speed
 
 ```
-cd $CONDA_PREFIX/share/openmm/examples
+cd $CONDA_PREFIX/examples
 python benchmark.py --heavy --precision=mixed --test pme --device 1 --platform CUDA --seconds 20
 ```
  
