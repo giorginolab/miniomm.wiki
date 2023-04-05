@@ -1,5 +1,11 @@
 You will need to adapt these instructions to the current OpenMM version (7.4.1 as of this writing).
 
+## Create a conda environment
+
+```
+conda create -n openmm8-test
+conda activate openmm8-test
+```
 
 ## Install prerequisites
 
@@ -21,7 +27,7 @@ cd openmm-7.5.0
 mkdir build
 cd build
 
-cmake .. -DSWIG_EXECUTABLE=`which swig` -DCMAKE_INSTALL_PREFIX=$HOME/Apps/openmm-7.5.0
+cmake .. -DSWIG_EXECUTABLE=`which swig` -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX
 make -j16
 make install
 make PythonInstall
