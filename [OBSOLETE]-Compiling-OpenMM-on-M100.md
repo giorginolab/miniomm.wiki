@@ -4,22 +4,22 @@ You will need to adapt these instructions to the current OpenMM version (7.4.1 a
 ## Create a conda environment with prerequisites
 
 ```
-conda create -n openmm8-test  -c conda-forge cmake make cython swig fftw doxygen numpy
+conda create -n openmm8-test  
 conda activate openmm8-test
+conda install -c conda-forge cmake make cython swig fftw doxygen numpy
 ```
 
 
 ## Download and build
 
 ```
-wget https://github.com/openmm/openmm/archive/7.5.0.tar.gz
-tar -zxvf 7.5.0.tar.gz
+version=8.0.0
+wget -O- https://github.com/openmm/openmm/archive/$version.tar.gz | tar -zxvf-
 
-module add cmake
-module add cuda/10.2
-module add gnu/8.4.0
+module add cuda
+module add gnu
 
-cd openmm-7.5.0
+cd openmm-$version
 mkdir build
 cd build
 
@@ -60,6 +60,6 @@ All differences are within tolerance.
 
 ```
 cd $CONDA_PREFIX/examples
-python benchmark.py  --precision=mixed --test pme --device 1 --platform CUDA --seconds 20
+python benchmark.py  --test pme --device 1 --platform CUDA --seconds 5
 ```
  
