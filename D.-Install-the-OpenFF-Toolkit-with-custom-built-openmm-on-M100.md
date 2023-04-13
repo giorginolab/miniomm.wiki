@@ -14,4 +14,5 @@ Next, add the packages required to build openmm
     conda install -c conda-forge cmake make cython swig fftw doxygen numpy
 
 Finally, follow the instructions for building and installing openmm. 
+The installation should overwrite the conda-supplied OpenMM.
 Test it.
