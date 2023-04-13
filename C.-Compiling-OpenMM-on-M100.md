@@ -19,13 +19,15 @@ conda install -c conda-forge cmake make cython swig fftw doxygen numpy
 
 ## Build
 
-```
-module add cuda
+If you need to start over a build, e.g. to install in a different environment, delete the `build` directory.
 
+```
 cd openmm-$version
 mkdir build
 cd build
 
+
+module add cuda
 cmake .. -DSWIG_EXECUTABLE=`which swig` -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX
 make -j16
 make install
