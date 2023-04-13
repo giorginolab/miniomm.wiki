@@ -1,6 +1,13 @@
 You will need to adapt these instructions to the current OpenMM version (7.4.1 as of this writing).
 
 
+## Download
+
+```
+version=8.0.0
+wget -O- https://github.com/openmm/openmm/archive/$version.tar.gz | tar -zxvf-
+```
+
 ## Create a conda environment with prerequisites
 
 ```
@@ -10,14 +17,10 @@ conda install -c conda-forge cmake make cython swig fftw doxygen numpy
 ```
 
 
-## Download and build
+## Build
 
 ```
-version=8.0.0
-wget -O- https://github.com/openmm/openmm/archive/$version.tar.gz | tar -zxvf-
-
 module add cuda
-module add gnu
 
 cd openmm-$version
 mkdir build
