@@ -1,4 +1,4 @@
-You will need to adapt these instructions to the current OpenMM version (7.4.1 as of this writing).
+You will need to adapt these instructions to the current OpenMM version (8.0.0 as of this writing).
 
 
 ## Download
