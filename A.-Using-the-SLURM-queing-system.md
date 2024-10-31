@@ -44,15 +44,15 @@ Historical usage
 ## Interactive submission for testing
 
 In the following, use the `[--gres=gpu:1]` option to request a GPU. This is needed for 
-miniomm, for example.
+miniomm, for example. Square brackets means optional. 
 
 Purely interactive command: it will allocate an interactive shell.
 
-    srun [--gres=gpu:1] --pty bash
+    srun [--gres=gpu:1] [-p boost_usr_prod]  --pty bash
 
 Launch a command with output on the current terminal.
 
-    srun [--gres=gpu:1] --pty miniomm [parameters]
+    srun [--gres=gpu:1] [-p boost_usr_prod] --pty miniomm [parameters]
 
 Note that the prompt changes indicating a different node!
 
@@ -63,15 +63,9 @@ To launch longer running processes, you may want to detach from the
 current terminal and run in background. This is important because 
 the "time slot" may take a long while to be assigned.
 
-If the process runs in < 4 hours, you may use the test queue, 
-which is "free":
+There is a 24-hour-max production queue (consumes account time)
 
-    sbatch  --gres=gpu:1 --time 4:00:00 -p m100_all_serial miniomm 
-
-
-Otherwise, there is a 24-hour-max production queue (consumes account time)
-
-    sbatch  --gres=gpu:1 --time 23:30:00 -p m100_usr_prod miniomm
+    sbatch  --gres=gpu:1 --time 24:00:00 -p boost_usr_prod miniomm
 
 
 ## Submitting multiple steps
